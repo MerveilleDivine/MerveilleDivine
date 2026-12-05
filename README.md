@@ -7,6 +7,7 @@ Software engineer with a background in computer engineering, mathematics and phy
 | Project | Engineering focus |
 | --- | --- |
 | [Stockroom API](https://github.com/MerveilleDivine/-stockroom-api) · Python / FastAPI | Transactional inventory reservations, idempotency, SQL concurrency, role-based access and fault-injection tests. |
+| [Eneba Marketplace](https://github.com/MerveilleDivine/eneba) · Go / React / PostgreSQL | Independent game marketplace assignment with atomic checkout, seller offers and digital-key allocation. [Live demo](https://eneba-marketplace-demo.vercel.app). |
 | [CPU Scheduler Simulator](https://github.com/MerveilleDivine/cpu-scheduler-simulator) · C++ | Five scheduling policies, event-driven simulation and 636 schedules checked against an independent reference. |
 | [Webhook Relay](https://github.com/MerveilleDivine/webhook-relay) · Python | Signed delivery, transactional outbox, retries, worker leases and crash recovery. |
 | [Roomwise](https://github.com/MerveilleDivine/room_reservation_system) · C# / TypeScript | Booking conflict prevention, availability, recovery from lost confirmations and a browser demo. |
