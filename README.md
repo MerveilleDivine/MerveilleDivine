@@ -1,42 +1,29 @@
 <p><em>I build software that makes sense.</em></p>
 
-<br>
+Software engineer with a background in computer engineering, mathematics and physics. I care about how software behaves under concurrent requests, unexpected failures and real operational constraints.
 
-### Projects
+### Selected engineering projects
 
-**Eneba Marketplace** · [View ↗](https://github.com/MerveilleDivine/eneba)  
-A game marketplace with seller comparisons, transactional checkout and digital-key delivery.
+| Project | Engineering focus |
+| --- | --- |
+| [Stockroom API](https://github.com/MerveilleDivine/-stockroom-api) · Python / FastAPI | Transactional inventory reservations, idempotency, SQL concurrency, role-based access and fault-injection tests. |
+| [CPU Scheduler Simulator](https://github.com/MerveilleDivine/cpu-scheduler-simulator) · C++ | Five scheduling policies, event-driven simulation and 636 schedules checked against an independent reference. |
+| [Webhook Relay](https://github.com/MerveilleDivine/webhook-relay) · Python | Signed delivery, transactional outbox, retries, worker leases and crash recovery. |
+| [Roomwise](https://github.com/MerveilleDivine/room_reservation_system) · C# / TypeScript | Booking conflict prevention, availability, recovery from lost confirmations and a browser demo. |
+| [CIFAR-10 Image Classifier](https://github.com/MerveilleDivine/cifar10-image-classifier) · Python | ResNet-50 training, evaluation and inference workflows. |
 
-**Roomwise** · [View ↗](https://github.com/MerveilleDivine/room_reservation_system)  
-Meeting-room bookings, conflict checks, room suggestions and reservation management.
+### Applications and client work
 
-**Equitas RDC** · [View ↗](https://www.mervine.dev/projects/equitas-rdc)  
-A bilingual organisation website with French and English content.
-
-**Webhook Relay** · [View ↗](https://github.com/MerveilleDivine/webhook-relay)  
-Signed webhook delivery, retries, concurrent workers and recovery after crashes.
-
-**Covenant Connect** · [View ↗](https://www.mervine.dev/projects/covenant-connect)  
-A private space for couples to plan, communicate and keep shared memories.
-
-**CPU Scheduler Simulator** · [View ↗](https://github.com/MerveilleDivine/cpu-scheduler-simulator)  
-Five CPU scheduling algorithms with execution timelines and performance metrics.
-
-**CIFAR-10 Image Classifier** · [View ↗](https://github.com/MerveilleDivine/cifar10-image-classifier)  
-A ResNet-50 experiment with separate training, evaluation and inference workflows.
-
-**Papa AI Toolbox** · [View ↗](https://github.com/MerveilleDivine/papa-ai-toolbox)  
-A French-language guide to AI tools, made for my father.
-
-**Remote Job Search** · [View ↗](https://github.com/MerveilleDivine/remote-job-search)  
-A Python tool for finding, filtering and exporting remote job listings.
-
-<br>
+- [Equitas RDC](https://www.mervine.dev/projects/equitas-rdc) — bilingual organisation website.
+- [Covenant Connect](https://www.mervine.dev/projects/covenant-connect) — shared planning, communication and memories; private application.
+- [Portfolio and project case studies](https://www.mervine.dev/) — selected application work and engineering decisions.
 
 ### Research
 
-My master's research studied where autonomous coding agents fail and how they recover, using 100 SWE-agent runs on SWE-bench Lite.
+My master's research examined where autonomous coding agents fail and how they recover, using 100 SWE-agent runs on SWE-bench Lite. I investigated code changes and execution evidence rather than treating benchmark results alone as proof of correctness.
 
-<br>
+### Other work
 
-[Website](https://www.mervine.dev/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/mervine-muganguzi/) &nbsp;·&nbsp; [Contact](https://www.mervine.dev/#contact) &nbsp;·&nbsp; [All repositories](https://github.com/MerveilleDivine?tab=repositories)
+[Remote Job Search](https://github.com/MerveilleDivine/remote-job-search) · [Papa AI Toolbox](https://github.com/MerveilleDivine/papa-ai-toolbox)
+
+[Website](https://www.mervine.dev/) · [LinkedIn](https://www.linkedin.com/in/mervine-muganguzi/) · [Contact](https://www.mervine.dev/#contact) · [All repositories](https://github.com/MerveilleDivine?tab=repositories)
